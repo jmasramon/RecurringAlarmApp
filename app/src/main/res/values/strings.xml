@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Recurring Alarm</string>
+    <string name="notification_title">Recurring Alarm</string>
+    <string name="notification_text">Alarm triggered!</string>
+    <string name="channel_name">Alarm Notifications</string>
+    <string name="channel_description">Notifications for recurring alarms</string>
+</resources>
